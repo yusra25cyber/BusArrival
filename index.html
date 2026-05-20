@@ -1,0 +1,34 @@
+<!-- refer to this slides for instruction, copy and paste the link in search bar: https://docs.google.com/presentation/d/1z5AYEDOrDuElAU95kQfUw7aX3wH5ci6Ulaualm8DPKI/edit?usp=sharing -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Bus Arrival App</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <h1>Bus Arrival App</h1>
+    <img src="bus.png" alt="" height="150px" />
+    <label for="busStopId">Bus Stop ID:</label>
+    <input
+      type="text"
+      id="busStopId"
+      name="busStopId"
+      placeholder="enter bus stop ID"
+    />
+    <button onclick="getBusTiming()">Submit</button>
+   <table style="border-collapse: saperate;
+   border-spacing: 0 10px"></table>
+    <tr>
+      <td>Bus no            .</td>
+    </tr>
+    <tr>
+      <td>arrival time</td>
+    </tr>
+   
+    <div id="arrivalInfo"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
